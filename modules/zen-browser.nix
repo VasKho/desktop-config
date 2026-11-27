@@ -79,7 +79,7 @@ in {
         "zen.themes.disable-all" = true;
       };
 
-      keyboardShortcutsVersion = 19;
+      keyboardShortcutsVersion = 20;
       keyboardShortcuts = [
         {
           id = "key_newNavigatorTab";

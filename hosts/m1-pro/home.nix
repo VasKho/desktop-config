@@ -8,10 +8,13 @@
       android-tools
       typst
       tinymist
-      mpv-unwrapped
+      iina
       kubectl
       k9s
       kubernetes-helm
+      ffmpeg
+      tree-sitter
+      git-filter-repo
       (pkgs.callPackage "${self}/pkgs/harbor.nix" { })
     ];
   };
