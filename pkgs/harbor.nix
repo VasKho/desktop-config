@@ -1,10 +1,10 @@
 { lib, stdenvNoCC, fetchurl }:
 stdenvNoCC.mkDerivation rec {
   pname = "Harbor";
-  version = "1.6.0";
+  version = "1.9.1";
   src = fetchurl {
-    url = "https://github.com/thsnkhn/harbor/releases/download/v${version}/${pname}.dmg";
-    hash = "sha256-cLeke9mGR+/dL7pfEtXcL555/fkEiIbyAYiVexoGKRw=";
+    url = "https://github.com/thsnkhn/harbor/releases/download/v${version}/${pname}-${version}-Apple-Silicon.dmg";
+    hash = "sha256-BPYhb1OcgAJ56Iey+hzkjEC+MZ27e+BiQylfSnCVtzA=";
   };
 
   dontPatch = true;
