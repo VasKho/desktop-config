@@ -86,6 +86,31 @@
           tab_size = 4;
         };
       };
+      language_models = {
+        openai_compatible = {
+          "Z.ai" = {
+            api_url = "https://api.z.ai/api/paas/v4";
+            available_models = [
+              {
+                name = "glm-4.7-flash";
+                max_tokens = 200000;
+                max_output_tokens = 32000;
+                max_completion_tokens = 200000;
+                reasoning_effort = "medium";
+                capabilities = {
+                  tools = true;
+                  images = false;
+                  parallel_tool_calls = false;
+                  prompt_cache_key = false;
+                  chat_completions = true;
+                  interleaved_reasoning = false;
+                  max_tokens_parameter = false;
+                };
+              }
+            ];
+          };
+        };
+      };
     };
   };
 }
