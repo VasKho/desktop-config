@@ -39,6 +39,12 @@ in {
     fish.enable = true;
   };
 
+  services.dnsmasq = {
+    enable = true;
+    bind = "127.0.0.1";
+    addresses."k8s.local" = "127.0.0.1";
+  };
+
   environment.systemPackages = with pkgs; [
     fzf
     nixd
