@@ -109,6 +109,27 @@
               }
             ];
           };
+          "Kilo Gateway (Nemotron Ultra)" = {
+            api_url = "https://api.kilo.ai/api/gateway";
+            available_models = [
+              {
+                name = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free";
+                max_tokens = 200000;
+                max_output_tokens = 32000;
+                max_completion_tokens = 200000;
+                reasoning_effort = "medium";
+                capabilities = {
+                  tools = true;
+                  images = false;
+                  parallel_tool_calls = true;
+                  prompt_cache_key = false;
+                  chat_completions = true;
+                  interleaved_reasoning = false;
+                  max_tokens_parameter = true;
+                };
+              }
+            ];
+          };
         };
       };
     };
